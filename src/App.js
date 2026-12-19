@@ -343,7 +343,7 @@ HAPPY BIRTHDAY, MY FAVOURITE PERSON. ❤️`;
       if (index >= message.length) window.clearInterval(timer);
     }, 32);
     return () => window.clearInterval(timer);
-  }, [letterOpen]);
+ }, [letterOpen, message]);
 
 const playSong = () => {
   window.dispatchEvent(new Event("pause-bg"));

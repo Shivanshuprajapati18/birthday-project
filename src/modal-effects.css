@@ -1,0 +1,375 @@
+.modal-backdrop {
+    overflow: hidden;
+    background: radial-gradient(circle at 20% 20%, #f06b9a55, transparent 25%), radial-gradient(circle at 85% 80%, #ffb4ca44, transparent 28%), #4d072dcc;
+}
+
+.modal-backdrop::before,
+.modal-backdrop::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.modal-backdrop::before {
+    width: 380px;
+    height: 380px;
+    top: -150px;
+    right: -80px;
+    background: #f36b9b44;
+    animation: modal-orb 9s ease-in-out infinite;
+}
+
+.modal-backdrop::after {
+    width: 250px;
+    height: 250px;
+    left: -100px;
+    bottom: -70px;
+    background: #ffb3c944;
+    animation: modal-orb 12s ease-in-out infinite reverse;
+}
+
+.love-modal {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(145deg, #fffafd, #ffeaf2);
+    border: 1px solid #fff;
+    box-shadow: 0 25px 70px #24001480, 0 0 0 8px #ffffff0d;
+}
+
+.love-modal::before {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border: 1px solid #f8bed0;
+    pointer-events: none;
+    animation: border-glow 2.8s ease-in-out infinite;
+}
+
+.modal-icon {
+    position: relative;
+    z-index: 1;
+    width: 65px;
+    height: 65px;
+    margin-bottom: 8px;
+    box-shadow: 0 0 0 9px #ffe0eb88, 0 0 32px #f04c88aa;
+    animation: heartbeat 1.35s ease-in-out infinite;
+}
+
+.modal-icon svg {
+    animation: heart-tilt 1.35s ease-in-out infinite;
+}
+
+.modal-sparkle-line {
+    position: relative;
+    z-index: 1;
+    color: #ef6b98;
+    font-size: 15px;
+    letter-spacing: .25em;
+    margin-bottom: 8px;
+    animation: shimmer 2s ease-in-out infinite;
+}
+
+.modal-float {
+    position: absolute;
+    z-index: 2;
+    color: #ed5b8d;
+    font: 600 28px 'Playfair Display', serif;
+    pointer-events: none;
+}
+
+.float-one {
+    top: 17%;
+    left: 12%;
+    animation: float-heart 3.5s ease-in-out infinite;
+}
+
+.float-two {
+    top: 27%;
+    right: 13%;
+    color: #efa5bb;
+    font-size: 17px;
+    animation: float-heart 2.8s ease-in-out .4s infinite;
+}
+
+.float-three {
+    bottom: 16%;
+    right: 15%;
+    color: #f28aad;
+    animation: float-heart 4s ease-in-out .8s infinite;
+}
+
+.love-modal h2,
+.love-modal p,
+.love-modal .primary-button {
+    position: relative;
+    z-index: 1;
+}
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    14% {
+        transform: scale(1.12);
+    }
+
+    28% {
+        transform: scale(1);
+    }
+
+    42% {
+        transform: scale(1.08);
+    }
+
+    56% {
+        transform: scale(1);
+    }
+}
+
+@keyframes heart-tilt {
+
+    0%,
+    100% {
+        transform: rotate(0);
+    }
+
+    20% {
+        transform: rotate(-8deg);
+    }
+
+    40% {
+        transform: rotate(8deg);
+    }
+}
+
+@keyframes modal-orb {
+
+    0%,
+    100% {
+        transform: translate(0, 0) scale(1);
+    }
+
+    50% {
+        transform: translate(-35px, 42px) scale(1.16);
+    }
+}
+
+@keyframes border-glow {
+
+    0%,
+    100% {
+        opacity: .55;
+    }
+
+    50% {
+        opacity: 1;
+        box-shadow: 0 0 22px #f37ca366;
+    }
+}
+
+@keyframes shimmer {
+
+    0%,
+    100% {
+        opacity: .55;
+        transform: translateY(0);
+    }
+
+    50% {
+        opacity: 1;
+        transform: translateY(-3px);
+    }
+}
+
+@keyframes float-heart {
+
+    0%,
+    100% {
+        transform: translateY(5px) rotate(-8deg);
+        opacity: .55;
+    }
+
+    50% {
+        transform: translateY(-13px) rotate(8deg);
+        opacity: 1;
+    }
+}
+
+.final-dialog {
+    width: min(720px, 92%);
+    max-height: 92vh;
+}
+
+.letter-card {
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 40px 42px 34px;
+    background: radial-gradient(circle at 10% 15%, #ffe0ea 0 2px, transparent 3px), radial-gradient(circle at 88% 20%, #f8bfd2 0 1px, transparent 3px), linear-gradient(135deg, #fffafc, #fff0f5);
+    border: 10px solid #fff;
+    outline: 1px solid #f2b3c9;
+    box-shadow: 0 25px 80px #26001680, inset 0 0 0 1px #f7c5d6;
+}
+
+.letter-card::before,
+.letter-card::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    border-radius: 50%;
+    opacity: .4;
+    filter: blur(2px);
+}
+
+.letter-card::before {
+    width: 170px;
+    height: 170px;
+    top: -80px;
+    left: -70px;
+    background: #ffc5d8;
+}
+
+.letter-card::after {
+    width: 130px;
+    height: 130px;
+    right: -55px;
+    bottom: 90px;
+    background: #f6b1c8;
+}
+
+.letter-topper {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    color: #e25483;
+    margin-bottom: 18px;
+}
+
+.letter-topper span {
+    font: 24px 'Playfair Display', serif;
+}
+
+.letter-topper small {
+    font: 700 9px 'DM Sans', sans-serif;
+    letter-spacing: .2em;
+}
+
+.letter-card .photo-upload {
+    width: 112px;
+    height: 112px;
+    border-width: 4px;
+    box-shadow: 0 8px 20px #ac3b6728;
+}
+
+.letter-card h2 {
+    position: relative;
+    z-index: 1;
+    font-size: 43px;
+    margin: 15px 0 12px;
+}
+
+.typed-letter {
+    position: relative;
+    z-index: 1;
+    min-height: 83px;
+    max-width: 500px !important;
+    margin: 0 auto 14px !important;
+    font: 500 16px/1.8 'DM Sans', sans-serif;
+    color: #76435d !important;
+}
+
+.typing-cursor {
+    color: #e91e63;
+    font-weight: 700;
+    animation: cursor-blink .8s step-end infinite;
+}
+
+.letter-divider {
+    position: relative;
+    z-index: 1;
+    color: #e65a88;
+    font-size: 13px;
+    letter-spacing: .3em;
+    margin: 22px 0 16px;
+}
+
+.letter-gallery {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+}
+
+.letter-gallery img {
+    width: 100%;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border: 4px solid #fff;
+    box-shadow: 0 6px 12px #9c2c5b22;
+    transform: rotate(-2deg);
+}
+
+.letter-gallery img:nth-child(2) {
+    transform: rotate(2deg) translateY(5px);
+}
+
+.letter-gallery img:nth-child(3) {
+    transform: rotate(-1deg) translateY(-3px);
+}
+
+.letter-gallery img:nth-child(4) {
+    transform: rotate(3deg) translateY(4px);
+}
+
+@keyframes cursor-blink {
+
+    0%,
+    45% {
+        opacity: 1;
+    }
+
+    46%,
+    100% {
+        opacity: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .letter-card {
+        padding: 30px 18px 25px;
+        border-width: 7px;
+    }
+
+    .letter-topper {
+        gap: 9px;
+    }
+
+    .letter-topper small {
+        font-size: 7px;
+    }
+
+    .letter-card h2 {
+        font-size: 32px;
+    }
+
+    .typed-letter {
+        font-size: 13px;
+        min-height: 108px;
+    }
+
+    .letter-gallery {
+        gap: 5px;
+    }
+
+    .letter-gallery img {
+        border-width: 3px;
+    }
+}
